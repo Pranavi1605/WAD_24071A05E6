@@ -1,0 +1,13 @@
+<web-app>
+
+   <servlet>
+      <servlet-name>CourierServlet</servlet-name>
+      <servlet-class>CourierServlet</servlet-class>
+   </servlet>
+
+   <servlet-mapping>
+      <servlet-name>CourierServlet</servlet-name>
+      <url-pattern>/courier</url-pattern>
+   </servlet-mapping>
+
+</web-app>
